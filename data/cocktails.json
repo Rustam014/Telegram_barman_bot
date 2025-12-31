@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Mojito",
+    "available": true,
+    "image": "mojito.png",
+    "price": 0
+  },
+  {
+    "id": 2,
+    "name": "Margarita",
+    "available": true,
+    "image": "margarita.png",
+    "price": 0
+  },
+  {
+    "id": 3,
+    "name": "Daiquiri",
+    "available": true,
+    "image": "dajkiri.png",
+    "price": 0
+  },
+  {
+    "id": 4,
+    "name": "Blue Lagoon",
+    "available": true,
+    "image": "blue_lagoon.png",
+    "price": 0
+  },
+  {
+    "id": 5,
+    "name": "Blue Hawaii",
+    "available": true,
+    "image": "blue_hawaii.png",
+    "price": 0
+  },
+  {
+    "id": 6,
+    "name": "Sex on the Beach",
+    "available": true,
+    "image": "sex_on_the_beach.png",
+    "price": 0
+  },
+  {
+    "id": 7,
+    "name": "Long Island Iced Tea",
+    "available": true,
+    "image": "long_island_iced_tea.png",
+    "price": 0
+  },
+  {
+    "id": 8,
+    "name": "Green Fairy",
+    "available": true,
+    "image": "green_fairy.png",
+    "price": 0
+  },
+  {
+    "id": 9,
+    "name": "Absinthe Sour",
+    "available": true,
+    "image": "absinthe_sour.png",
+    "price": 0
+  },
+  {
+    "id": 10,
+    "name": "Absinthe Shot",
+    "available": true,
+    "image": "absent_shot.png",
+    "price": 0
+  },
+  {
+    "id": 11,
+    "name": "White Lady",
+    "available": true,
+    "image": "white_lady.png",
+    "price": 0
+  },
+  {
+    "id": 12,
+    "name": "Gin and Tonic",
+    "available": true,
+    "image": "gin_and_tonic.png",
+    "price": 0
+  }
+]
